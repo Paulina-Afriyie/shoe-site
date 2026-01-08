@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: lighter;
+}
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  
+}
+
+.cart {
+  font-weight: bold;
+}
+
+
+.profile-pic {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ff7a00;
+  position: relative;
+  bottom: -1vw;
+
+}
+
+
+.profile-menu {
+  position: absolute;
+  top: 70px;
+  right: 25px;
+  background-color: white;
+  height: 200px;
+  width: 180px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+  display: none;
+  z-index: 1000;
+}
+
+.profile-menu a {
+  display: block;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.profile-menu a:hover {
+  background: #f2f2f2;
+}
+
+.profile-menu hr {
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.logout {
+  color: red;
+}
